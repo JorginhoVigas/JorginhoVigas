@@ -1,0 +1,40 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111D35"/>
+      <stop offset="100%" stop-color="#1F6FEB"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#79C0FF"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#58A6FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="15.5" stroke="#30363D"/>
+
+  <!-- Brilho sutil à direita -->
+  <circle cx="1050" cy="60" r="180" fill="#58A6FF" fill-opacity="0.12"/>
+
+  <!-- Barra lateral de destaque -->
+  <rect x="64" y="68" width="5" height="124" rx="2.5" fill="url(#accent)"/>
+
+  <!-- Textos -->
+  <text x="92" y="118" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.5">
+    Jorge Vigas
+  </text>
+
+  <text x="92" y="156" fill="#58A6FF" font-family="Consolas, Monaco, monospace" font-size="19" font-weight="600">
+    Analista de Suporte N2  |  Desenvolvedor Full-Stack  |  Dados &amp; Automação
+  </text>
+
+  <text x="92" y="188" fill="#8B949E" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="15">
+    M3X Tecnologia  •  Zentrix Br  •  North RP (RedM)
+  </text>
+</svg>
