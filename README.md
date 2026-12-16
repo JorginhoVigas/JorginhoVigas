@@ -1,7 +1,9 @@
 <div align="center">
 
-  <!-- Banner / Header animado -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=180&section=header&text=Jorge%20Vigas&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Suporte%20TI%20N2%20%7C%20Desenvolvedor%20Full-Stack%20%7C%20Dados%20%26%20Automa%C3%A7%C3%A3o&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="Banner Jorge Vigas" />
+  <!-- Banner estático hospedado no próprio repositório -->
+  <img src="./banner.svg" width="100%" alt="Banner Jorge Vigas" />
+
+  <br /><br />
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Analista+de+Suporte+N2+na+M3X+Tecnologia;Desenvolvedor+Full-Stack+%26+Solu%C3%A7%C3%B5es+em+Dados;Fundador+%26+Arquiteto+na+Zentrix+Br;Criador+de+Sistemas+no+North+RP+(RedM)" alt="Typing SVG" />
 
@@ -47,7 +49,7 @@ Atuo na interseção entre **infraestrutura/suporte de TI**, **desenvolvimento d
 
 | Frente | Descrição | Stack Principal |
 | :--- | :--- | :--- |
-| **Zentrix Br** | Criação de sites, sistemas web, automações com IA e gestão de ambientes corporativos. | `Web` `Node.js` `M365` `Automação` |
+| **Zentrix Br** | Criação de sites, sistemas web, automações com IA e gestão de ambientes corporativos. | `Web` `Node.js` `M3X` `Automação` |
 | **Suporte & Infra N2 (M3X)** | Administração de redes, Active Directory, Windows/Linux, RMM e sustentação de ambientes. | `Windows Server` `Linux` `Zabbix` `Cloud` |
 | **Apex Gestor** | Sistema full-stack de gestão comercial e e-commerce desenvolvido em arquitetura MVC/DAO. | `Java` `JSP/Servlets` `MySQL` `Bootstrap` |
 | **North RP (RedM)** | Desenvolvimento de mecânicas, economia, interfaces e infraestrutura de servidor roleplay. | `Lua` `JS/HTML/CSS` `MySQL` |
@@ -87,10 +89,4 @@ Atuo na interseção entre **infraestrutura/suporte de TI**, **desenvolvimento d
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=JorginhoVigas&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=100&section=footer" width="100%" alt="Footer" />
 </div>
