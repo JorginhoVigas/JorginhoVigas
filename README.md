@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Banner estático hospedado no próprio repositório -->
-  <img src="./banner.svg" width="100%" alt="Banner Jorge Vigas" />
+  <img src="./banner_do_perfil_github.svg" width="100%" alt="Banner Jorge Vigas" />
 
   <br /><br />
 
